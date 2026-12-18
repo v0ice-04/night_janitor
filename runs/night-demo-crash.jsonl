@@ -1,0 +1,8 @@
+{"timestamp":"2026-12-18T13:48:26.300Z","level":"info","event":"demo_started","message":"Worker started fresh"}
+{"timestamp":"2026-12-18T13:48:26.314Z","level":"info","event":"demo_progress","message":"Checkpoint saved for ISSUE-1"}
+{"timestamp":"2026-12-18T13:48:26.583Z","level":"info","event":"demo_progress","message":"Checkpoint saved for ISSUE-2"}
+{"timestamp":"2026-12-18T13:48:27.859Z","level":"info","event":"demo_resumed","message":"Worker resumed at cycle 2, completed=ISSUE-1"}
+{"timestamp":"2026-12-18T13:48:27.859Z","level":"info","event":"demo_skip","message":"Skipping already-completed ISSUE-1"}
+{"timestamp":"2026-12-18T13:48:27.873Z","level":"info","event":"demo_progress","message":"Checkpoint saved for ISSUE-2"}
+{"timestamp":"2026-12-18T13:48:28.146Z","level":"info","event":"demo_progress","message":"Checkpoint saved for ISSUE-3"}
+{"timestamp":"2026-12-18T13:48:28.412Z","level":"info","event":"demo_finished","message":"Demo complete: 3 issues done"}

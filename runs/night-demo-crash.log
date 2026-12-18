@@ -1,0 +1,8 @@
+[2026-12-18T13:48:26.300Z] [INFO] [demo_started] Worker started fresh
+[2026-12-18T13:48:26.314Z] [INFO] [demo_progress] Checkpoint saved for ISSUE-1
+[2026-12-18T13:48:26.583Z] [INFO] [demo_progress] Checkpoint saved for ISSUE-2
+[2026-12-18T13:48:27.859Z] [INFO] [demo_resumed] Worker resumed at cycle 2, completed=ISSUE-1
+[2026-12-18T13:48:27.859Z] [INFO] [demo_skip] Skipping already-completed ISSUE-1
+[2026-12-18T13:48:27.873Z] [INFO] [demo_progress] Checkpoint saved for ISSUE-2
+[2026-12-18T13:48:28.146Z] [INFO] [demo_progress] Checkpoint saved for ISSUE-3
+[2026-12-18T13:48:28.412Z] [INFO] [demo_finished] Demo complete: 3 issues done

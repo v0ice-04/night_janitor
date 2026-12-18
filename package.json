@@ -1,0 +1,37 @@
+{
+  "name": "night-janitor",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Omega agents that fix SonarQube issues overnight using Tirion",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start:night": "node dist/index.js",
+    "demo:crash": "node dist/demo/crash.js",
+    "test": "npm run build && mkdir -p coverage && node --test --experimental-test-coverage --test-reporter=lcov --test-reporter-destination=coverage/lcov.info --test-reporter=spec --test-reporter-destination=stdout dist/test/*.test.js",
+    "test:watch": "node --test --watch",
+    "report": "node dist/report.js"
+  },
+  "keywords": [
+    "omega",
+    "tirion",
+    "sonarqube",
+    "agent",
+    "automation"
+  ],
+  "author": "Aryan",
+  "license": "MIT",
+  "dependencies": {
+    "@future-agi/omega-core": "^1.5.0",
+    "@future-agi/omega-memory": "^1.5.0",
+    "@future-agi/omega-sdk": "^1.5.0",
+    "octokit": "^5.0.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
