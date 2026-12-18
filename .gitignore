@@ -1,0 +1,11 @@
+# Node.js
+node_modules/
+
+# Environment files
+.env
+
+# State directories
+state/
+checkouts/
+
+# NOT ignored: runs/ (run logs must be committed)
